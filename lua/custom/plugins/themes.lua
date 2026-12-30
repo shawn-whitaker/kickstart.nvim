@@ -26,7 +26,15 @@ return {
         styles = {
           comments = {}, -- No italic styling for comments.
         },
+        color_overrides = {
+          latte = {
+            base = '#d8dce4',
+            mantle = '#ccd0da',
+            crust = '#bcc0cc',
+          },
+        },
       }
+      vim.cmd.colorscheme 'catppuccin-latte'
     end,
   },
   {
@@ -52,7 +60,8 @@ return {
       })
 
       -- Activate Dayfox after registering the fix.
-      vim.cmd.colorscheme 'dayfox'
+      -- vim.cmd.colorscheme 'dayfox'
+      -- DISABLED
     end,
   },
   {
